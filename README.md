@@ -1,4 +1,3 @@
-# Getting started with React
+# Something something react
 
-A project for learning the fundamental concepts of React.
-
+Doing lessons here.
